@@ -1,9 +1,9 @@
 import './Button.css';
 
-const Button = ({ text }) => {
+const Button = ({ className,text }) => {
   return (
     <div className='button-container'>
-      <button className='button-component'>{text}</button>
+      <button className={className}>{text}</button>
     </div>
   )
 
