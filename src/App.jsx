@@ -12,6 +12,7 @@ function App() {
       <Button className={'button-component'} text={'Io sono un button'} />
       <Image src={reactLogo} alt='logo react' />
       <Image src={webDevLogo} alt='logo-web-dev'/>
+      <Button className={'button-component'} text={'sono un nuovo button sto altrove'} /> 
 
 
     </>
